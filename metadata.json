@@ -1,0 +1,6 @@
+{
+  "name": "CampusFind AI – Smart Lost & Found Matcher",
+  "description": "Centralized campus portal to report lost and found items, search belongings, and match reports with AI-powered similarity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
